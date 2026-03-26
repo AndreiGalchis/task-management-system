@@ -14,7 +14,7 @@ public non-sealed class ComplexTask extends Task implements Serializable {
     }
 
     @Override
-    public int estimateDuration() {    /// ???
+    public int estimateDuration() {
         int estimatedDuration = 0;
         for(Task subTask: tasks) {
             estimatedDuration += subTask.estimateDuration();

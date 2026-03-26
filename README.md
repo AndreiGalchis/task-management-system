@@ -21,7 +21,6 @@ This project implements task management system where users can:
   - **Simple Tasks**: Time-bounded tasks with start/end hours
   - **Complex Tasks**: Hierarchical tasks that can contain subtasks (composite pattern)
 - **Task Assignment**: Assign tasks to employees with validation
-- **Status Tracking**: Modify task status (e.g., Pending, Completed)
 - **Workload Calculation**: Calculate total completed work duration per employee
 - **Data Persistence**: Automatic serialization/deserialization of all data
 
@@ -69,11 +68,6 @@ src/main/java/org/example/
 - **Persistence**: Java Serialization
 - **Architecture**: Layered MVC Pattern
 
-## Requirements
-
-- Java 23 or higher
-- Maven 3.6+
-
 ## Build Instructions
 
 ```bash
@@ -87,8 +81,6 @@ mvn clean package
 # Run the application
 mvn exec:java -Dexec.mainClass="org.example.Main"
 ```
-
-Or use your IDE (IntelliJ IDEA, Eclipse, VS Code) to build and run directly.
 
 ## Usage
 
@@ -110,29 +102,10 @@ Or use your IDE (IntelliJ IDEA, Eclipse, VS Code) to build and run directly.
 - **ComplexTask**: Calculates duration by summing all subtask durations recursively
 - Supports unlimited nesting of tasks
 
-### Validation
-- Duplicate employee ID prevention
-- Duplicate task ID prevention
-- Task completion validation for workload calculation
-
 ### Data Storage
 - Automatic serialization to `data.dat` on application shutdown
 - Automatic deserialization on application startup
 - Preserves all application state between sessions
-
-## Example Usage Scenario
-
-```
-1. Create two employees: Alice (ID: 1) and Bob (ID: 2)
-2. Create a simple task: "Code Review" (9:00-10:00) = 1 hour
-3. Create a complex project "Website Redesign" containing:
-   - "Frontend Development" (8:00-12:00) = 4 hours
-   - "Backend Development" (13:00-17:00) = 4 hours
-   - Total = 8 hours
-4. Assign "Code Review" to Alice and "Website Redesign" to Bob
-5. Mark tasks as completed
-6. Calculate Bob's total work: 8 hours
-```
 
 ## Learning Outcomes
 
@@ -144,11 +117,3 @@ This project demonstrates:
 - Serialization and Persistence
 - Maven Project Management
 - Clean Code Architecture
-
-## License
-
-This project is provided as-is for educational and portfolio purposes.
-
-## Author
-
-Created as a university assignment to demonstrate software engineering principles and design patterns.
